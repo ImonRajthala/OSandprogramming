@@ -16,6 +16,13 @@ This lab examines the classification of C functions according to two properties:
 | `type3_args_noreturn.c` | Type 3 | With arguments, no return value | `Sum is: 8` |
 | `type4_args_return.c` | Type 4 | With arguments, with return value | `Result: 8` |
 
+Outputs:
+<img width="241" height="97" alt="Screenshot 2026-12-10 103056" src="https://github.com/user-attachments/assets/e1ba1bfd-8472-4103-90cf-b9a796200912" />
+<img width="335" height="82" alt="Screenshot 2026-12-10 103016" src="https://github.com/user-attachments/assets/05f16798-66c0-4afe-a1f1-4b6465ded104" />
+<img width="200" height="116" alt="Screenshot 2026-12-10 103451" src="https://github.com/user-attachments/assets/0414e45d-0ecb-4de3-8c74-6aa70933af85" />
+<img width="303" height="132" alt="Screenshot 2026-12-10 103356" src="https://github.com/user-attachments/assets/0aa0e731-e6dc-4fe3-a11c-6293c90e4a41" />
+
+
 ## How to Run
 
 The programs were run in an online C compiler. To run them locally instead:
