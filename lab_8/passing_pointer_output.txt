@@ -1,0 +1,3 @@
+$ gcc passing_pointer.c -o passing_pointer -pthread
+$ ./passing_pointer
+Value is 10
