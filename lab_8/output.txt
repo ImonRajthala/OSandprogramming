@@ -7,8 +7,8 @@ $ ./pthrd_join
 main thread is running
 thread 1 is running
 
-$ gcc passing_pointer.c -o passing_pointer -pthread
-$ ./passing_pointer
+$ gcc concurrent_exec.c -o concurrent_exec -pthread
+$ ./concurrent_exec
 main thread is running (iteration 1)
 thread 1 is running(iteration 1)
 thread 1 is running(iteration 2)
