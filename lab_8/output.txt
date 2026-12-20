@@ -1,0 +1,22 @@
+$ gcc pre_term.c -o pre_term -pthread
+$ ./pre_term
+main thread is running
+
+$ gcc pthrd_join.c -o pthrd_join -pthread
+$ ./pthrd_join
+main thread is running
+thread 1 is running
+
+$ gcc passing_pointer.c -o passing_pointer -pthread
+$ ./passing_pointer
+main thread is running (iteration 1)
+thread 1 is running(iteration 1)
+thread 1 is running(iteration 2)
+main thread is running (iteration 2)
+thread 1 is running(iteration 3)
+main thread is running (iteration 3)
+thread 1 is running(iteration 4)
+main thread is running (iteration 4)
+thread 1 is running(iteration 5)
+main thread is running (iteration 5)
+
