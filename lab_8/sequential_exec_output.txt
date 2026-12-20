@@ -1,0 +1,9 @@
+$ gcc sequential_exec.c -o sequential_exec -pthread
+$ time ./sequential_exec
+Value is 100000010
+Value is 100000100
+Sequential: value=100000010, value1=100000100
+
+real	0m0.137s
+user	0m0.137s
+sys	0m0.000s
