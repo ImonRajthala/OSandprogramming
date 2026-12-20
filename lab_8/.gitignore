@@ -3,3 +3,4 @@ pthrd_join
 concurrent_exec
 passing_pointer
 sequential_exec
+parallel_exec

@@ -1,0 +1,9 @@
+$ gcc parallel_exec.c -o parallel_exec -pthread
+$ time ./parallel_exec
+Value is 100000010
+Value is 100000100
+Parallel: value=100000010, value1=100000100
+
+real	0m0.214s
+user	0m0.409s
+sys	0m0.004s
