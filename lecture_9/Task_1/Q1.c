@@ -16,7 +16,7 @@ void *depositor(void *arg)
         reg = reg + 10;            /* 2. modify */
         if (i % 1000 == 0)
             sched_yield();         /* invite a context switch */
-            bank_balance = reg;        /* 3. store */
+        bank_balance = reg;        /* 3. store */
     }
     return NULL;
 }
@@ -29,7 +29,7 @@ void *withdrawer(void *arg)
         reg = reg - 10;            /* 2. modify */
         if (i % 1000 == 0)
             sched_yield();         /* invite a context switch */
-            bank_balance = reg;        /* 3. store */
+        bank_balance = reg;        /* 3. store */
     }
     return NULL;
 }
