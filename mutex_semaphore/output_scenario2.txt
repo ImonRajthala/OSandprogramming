@@ -1,0 +1,10 @@
+Thread 3 acquired DB connection.
+Thread 1 acquired DB connection.
+Thread 2 acquired DB connection.
+Thread 3 releasing DB connection.
+Thread 1 releasing DB connection.
+Thread 2 releasing DB connection.
+Thread 4 acquired DB connection.
+Thread 5 acquired DB connection.
+Thread 4 releasing DB connection.
+Thread 5 releasing DB connection.
